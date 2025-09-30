@@ -1,0 +1,80 @@
+@import "primeicons/primeicons.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+    --fontFamily: "Rubik", sans-serif;
+    --headingFontFamily: "Jost", sans-serif;
+    --primaryColor: #335fd9 ;
+    --secondaryColor: #9C9C9C;
+    --thirdColor: #ff6a00;
+    --whiteColor: #ffffff;
+    --blackColor: #000000;
+    --headingColor: #111111;
+    --transition: all ease .5s;
+    --fontSize: 15px;
+    --borderRadius: 4px;
+    --boxShadow: 0 0 20px 3px rgba(0, 0, 0, .05);
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+}
+.p-megamenu{
+  border-radius: 0 !important;
+  border: 0 !important;
+}
+.p-megamenu-root-list{
+  justify-content: center;
+  width: 100%;
+}
+
+.title{
+  font-family: var(--fontFamily) !important;
+  font-size: 25px !important;
+  font-weight: 500 !important;
+}
+
+/* Customize the scrollbar */
+::-webkit-scrollbar {
+    width: 8px; /* Width of the scrollbar */
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1); /* Light transparent black for the track */
+    border-radius: 10px; /* Rounded corners for the track */
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background-color: rgba(51, 95, 217, 0.3); /* Lighter, semi-transparent blue for the thumb */
+    border-radius: 10px; /* Rounded corners for the thumb */
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(51, 95, 217, 0.5); /* Slightly darker but still light when hovering */
+  }
+
+  .p-carousel-indicator-active .p-carousel-indicator-button{
+    background-color: var(--primaryColor) !important;
+  }
+  /* Ensure that the yellow color applies with !important */
+.p-rating .p-rating-icon {
+  color: #ff6a00 !important;
+}
+
+.p-tooltip {
+  z-index: 999999 !important;
+}
+
+.p-tooltip .p-tooltip-text {
+  font-size: 0.7rem !important;
+  padding: 0.3rem 0.5rem !important;
+}
+
+  /* Apply extra padding only on large screens (lg: 1024px+) */
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1320px !important;
+  }
+}
+  
+  
